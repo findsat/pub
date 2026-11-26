@@ -617,6 +617,22 @@ CETV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001309/index
 
 
 购物 失效,#genre#
+4K1,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226011/1.m3u8
+4K2,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
+4K3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226012/index.m3u8
+4K4,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/1.m3u8
+4K5,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
+4K6,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227140/1.m3u8
+4K7,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227140/index.m3u8
+4K8,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226011/1.m3u8
+4K9,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/1.m3u8
+4K10,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226380/1.m3u8
+4K11,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221227140/1.m3u8
+4K12,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226011/1.m3u8
+4K13,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226011/index.m3u8
+4K14,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226012/1.m3u8
+4K15,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226226/1.m3u8
+4K16,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227140/1.m3u8
 4K,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226010/index.m3u8
 4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001275/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 4K,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226226/index.m3u8
